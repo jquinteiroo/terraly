@@ -16,3 +16,4 @@
 {"collected_at": "2026-11-26T19:36:19+00:00", "snapshot": "2026-11-26T193822Z.json", "record_count": 94, "new": 83, "changed": 0, "not_observed": 106, "enriched": 10}
 {"collected_at": "2026-11-30T23:23:15+00:00", "snapshot": "2026-11-30T232507Z.json", "record_count": 99, "new": 75, "changed": 18, "not_observed": 70, "enriched": 10}
 {"collected_at": "2026-12-04T07:08:54+00:00", "snapshot": "2026-12-04T071047Z.json", "record_count": 117, "new": 93, "changed": 0, "not_observed": 75, "enriched": 10}
+{"collected_at": "2026-12-07T23:48:54+00:00", "snapshot": "2026-12-07T235037Z.json", "record_count": 87, "new": 81, "changed": 2, "not_observed": 111, "enriched": 10}
