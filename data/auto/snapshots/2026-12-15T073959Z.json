@@ -1,0 +1,3667 @@
+{
+  "dataset": "terraly_auto_v1",
+  "source": "Viva Real",
+  "source_search_url": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/",
+  "city": "Indaiatuba",
+  "state": "SP",
+  "collected_at": "2026-12-15T07:38:01+00:00",
+  "timezone": "America/Sao_Paulo",
+  "methodology": "Busca incremental: varre páginas de resultado primeiro e enriquece somente anúncios novos, alterados ou ainda incompletos.",
+  "baseline_source": "data/auto/latest.json",
+  "record_count": 113,
+  "enriched_count": 10,
+  "search_pages_visited": [
+    "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/",
+    "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+    "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+    "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+    "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3"
+  ],
+  "events": {
+    "new_listing_ids": [
+      "2529959239",
+      "2564956695",
+      "2567384461",
+      "2573394663",
+      "2731802420",
+      "2795566013",
+      "2833665632",
+      "2843394231",
+      "2869725388",
+      "2880153678",
+      "2888711734",
+      "2888711812",
+      "2892240327",
+      "2892241312",
+      "2892243006",
+      "2892243611",
+      "2892243807",
+      "2892244003",
+      "2892245380",
+      "2893230691",
+      "2893233177",
+      "2893233373",
+      "2893979887",
+      "2894011489",
+      "2896536256",
+      "2896537328",
+      "2896538035",
+      "2896538395",
+      "2900478865",
+      "2900480052",
+      "2900480831",
+      "2900480892",
+      "2900481239",
+      "2900481818",
+      "2900482041",
+      "2900484659",
+      "2900485190",
+      "2900486507",
+      "2900486647",
+      "2900486975",
+      "2900487434",
+      "2900487532",
+      "2900489695",
+      "2900962699",
+      "2902108331",
+      "2902108440",
+      "2902412109",
+      "2906792404",
+      "2906793553",
+      "2906794800",
+      "2909305154",
+      "2909305677",
+      "2909306533",
+      "2909308438",
+      "2909309332",
+      "2911669406",
+      "2911671283",
+      "2911916078",
+      "2911980752",
+      "2912054044",
+      "2912118817",
+      "2914122684",
+      "2914930554",
+      "2915413464",
+      "2915426558",
+      "2916768694",
+      "2916826999",
+      "2919165098",
+      "2921313492",
+      "2921322690",
+      "2922338974",
+      "2923636483",
+      "2924518688",
+      "2924646610",
+      "2925740199",
+      "2926002300",
+      "2926643324",
+      "2926747775",
+      "2926748010",
+      "2926748511",
+      "2926748787",
+      "2926748894",
+      "2926748898",
+      "2926749242",
+      "2926749612",
+      "2926749945",
+      "2926749964",
+      "2926750472",
+      "2926750947",
+      "2926751067",
+      "2926753080",
+      "2926754141",
+      "2926810786",
+      "2926983537",
+      "2926995619"
+    ],
+    "changed_listing_ids": [
+      "2888712408",
+      "2892233433",
+      "2892240934",
+      "2892241294",
+      "2896537329",
+      "2901339896",
+      "2902108939",
+      "2906793333",
+      "2912453325",
+      "2917530862",
+      "2917540782",
+      "2917553652",
+      "2917870199",
+      "2917888420",
+      "2917909827"
+    ],
+    "not_observed_listing_ids": [
+      "2490500979",
+      "2597666172",
+      "2669494595",
+      "2705469070",
+      "2774868095",
+      "2824055930",
+      "2850189714",
+      "2871688296",
+      "2880151707",
+      "2880154180",
+      "2881623320",
+      "2888711410",
+      "2888713202",
+      "2888713477",
+      "2888713675",
+      "2888713681",
+      "2892238047",
+      "2892240096",
+      "2892240941",
+      "2894740877",
+      "2896538046",
+      "2896540398",
+      "2900483608",
+      "2900483682",
+      "2900483957",
+      "2900484176",
+      "2900484648",
+      "2900486312",
+      "2900486596",
+      "2900486646",
+      "2900487169",
+      "2900487382",
+      "2905825513",
+      "2906789609",
+      "2906790275",
+      "2906793361",
+      "2911417517",
+      "2912447680",
+      "2912447682",
+      "2912453041",
+      "2912453939",
+      "2912454623",
+      "2912454820",
+      "2912454915",
+      "2912455017",
+      "2912455213",
+      "2912455413",
+      "2913545511",
+      "2914383057",
+      "2915439165",
+      "2917652653",
+      "2917706833",
+      "2918047880",
+      "2918459635",
+      "2918625179",
+      "2918990240",
+      "2921321255",
+      "2921323392",
+      "2921366073",
+      "2922015295",
+      "2922070772",
+      "2922226851",
+      "2922452343",
+      "2922477112",
+      "2922951008",
+      "2923380240",
+      "2924121306",
+      "2924121308",
+      "2924121309",
+      "2924303172",
+      "2924515175",
+      "2924518614",
+      "2924526521",
+      "2924539188",
+      "2924761998",
+      "2925138253",
+      "2925241896",
+      "2925522060",
+      "2925523715",
+      "2925535410",
+      "2926305554",
+      "2926305557",
+      "2926305723",
+      "2926404661",
+      "2926426532",
+      "2926432987",
+      "2926466384",
+      "2926466629",
+      "2926467235"
+    ],
+    "enrichment_errors": {}
+  },
+  "records": [
+    {
+      "listing_id": "2529959239",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-reserva-petrus-bairros-indaiatuba-1121m2-venda-RS1681620-id-2529959239/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1681620,
+        "area_m2": 1121,
+        "price_per_m2_brl": 1500.11,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 600,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 700,
+        "iptu_exempt": false,
+        "neighborhood": "Reserva Petrus",
+        "address_displayed": "Rua Élcio Peres, 20921 - Reserva Petrus, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 1121m² - Reserva Petrus",
+        "description": "Este terreno à venda no Condomínio Reserva Petrus em Indaiatuba/SP contempla 1.121,08 m² de área total.",
+        "price_brl": 1681620,
+        "area_m2": 1121,
+        "condo_fee_brl": 600,
+        "condo_fee_exempt": null,
+        "iptu_brl": 700,
+        "iptu_exempt": null,
+        "address_displayed": "Rua Élcio Peres, 20921 - Reserva Petrus, Indaiatuba - SP",
+        "street": "Rua Élcio Peres",
+        "neighborhood": "Reserva Petrus",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Reserva Petrus",
+        "advertiser": "Silvana Carvalho Imobiliária - Indaiatuba Vendas",
+        "creci": null,
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2021-08-06T00:00:00Z",
+        "updated_at": "2023-10-03T00:00:00Z",
+        "photo_count": 37,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2564956695",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-terras-de-itaici-bairros-indaiatuba-3740m2-venda-RS1485000-id-2564956695/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1485000,
+        "area_m2": 3740,
+        "price_per_m2_brl": 397.06,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 350,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": "Terras de Itaici",
+        "address_displayed": "Terras de Itaici, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 3740m² - Terras de Itaici",
+        "description": null,
+        "price_brl": 1485000,
+        "area_m2": 3740,
+        "condo_fee_brl": 350,
+        "condo_fee_exempt": null,
+        "iptu_brl": null,
+        "iptu_exempt": null,
+        "address_displayed": "Terras de Itaici, Indaiatuba - SP",
+        "street": null,
+        "neighborhood": "Terras de Itaici",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": null,
+        "advertiser": "Imobiliária Rocha & Sant'Anna",
+        "creci": "031918-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [
+          "Pista de cooper",
+          "Condomínio fechado",
+          "Academia"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2019-05-31T00:00:00Z",
+        "updated_at": "2023-10-01T00:00:00Z",
+        "photo_count": 17,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2567384461",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-vale-das-laranjeiras-bairros-indaiatuba-3420m2-venda-RS1600000-id-2567384461/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1600000,
+        "area_m2": 3420,
+        "price_per_m2_brl": 467.84,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 222,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 324,
+        "iptu_exempt": false,
+        "neighborhood": "Vale das Laranjeiras",
+        "address_displayed": "Alameda Beja, 24291 - Vale das Laranjeiras, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 3420m² - Vale das Laranjeiras",
+        "description": "Lote/Terreno à venda no Condomínio Vale das Laranjeiras em Indaiatuba/SP, com 3.420 m² de área total. Pronto para construir!",
+        "price_brl": 1600000,
+        "area_m2": 3420,
+        "condo_fee_brl": 222,
+        "condo_fee_exempt": null,
+        "iptu_brl": 324,
+        "iptu_exempt": null,
+        "address_displayed": "Alameda Beja, 24291 - Vale das Laranjeiras, Indaiatuba - SP",
+        "street": "Alameda Beja",
+        "neighborhood": "Vale das Laranjeiras",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Vale das Laranjeiras",
+        "advertiser": "Silvana Carvalho Imobiliária - Indaiatuba Vendas",
+        "creci": null,
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": "declive",
+        "infrastructure": [
+          "área de lazer completa",
+          "segurança 24 horas",
+          "extensa área de preservação ambiental",
+          "ruas arborizadas",
+          "lagos de pesca privativos"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2022-06-19T00:00:00Z",
+        "updated_at": "2023-10-07T00:00:00Z",
+        "photo_count": 29,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2573394663",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-vale-das-laranjeiras-bairros-indaiatuba-8076m2-venda-RS2600000-id-2573394663/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 2600000,
+        "area_m2": 8076,
+        "price_per_m2_brl": 321.94,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 445,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 226,
+        "iptu_exempt": false,
+        "neighborhood": "Vale das Laranjeiras",
+        "address_displayed": "Alameda Beja, 24421 - Vale das Laranjeiras, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 8076m² - Vale das Laranjeiras",
+        "description": "Terreno à venda no Condomínio Vale das Laranjeiras em Indaiatuba/SP, com 8.076 m² de área total. Excepcional lote com ótima topografia, localizado em região privilegiada no condomínio. Pronto para construir!",
+        "price_brl": 2600000,
+        "area_m2": 8076,
+        "condo_fee_brl": 445,
+        "condo_fee_exempt": false,
+        "iptu_brl": 226,
+        "iptu_exempt": false,
+        "address_displayed": "Alameda Beja, 24421 - Vale das Laranjeiras, Indaiatuba - SP",
+        "street": "Alameda Beja",
+        "neighborhood": "Vale das Laranjeiras",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Vale das Laranjeiras",
+        "advertiser": "Silvana Carvalho Imobiliária - Indaiatuba Vendas",
+        "creci": null,
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [
+          "Mercados",
+          "Padarias",
+          "Farmácias",
+          "Postos de gasolina"
+        ],
+        "condominium_features": [
+          "Área de lazer completa",
+          "Segurança 24 horas",
+          "Extensa área de preservação ambiental",
+          "Ruas arborizadas",
+          "Lagos de pesca privativos"
+        ],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2022-07-27",
+        "updated_at": "2023-10-03",
+        "photo_count": 29,
+        "has_existing_improvement": false,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2731802420",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-colinas-do-mosteiro-de-itaici-bairros-indaiatuba-4000m2-venda-RS1400000-id-2731802420/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1400000,
+        "area_m2": 4000,
+        "price_per_m2_brl": 350.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 300,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": "Colinas do Mosteiro de Itaici",
+        "address_displayed": "Alameda dos Mognos - Colinas do Mosteiro de Itaici, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 4000m² - Colinas do Mosteiro de Itaici",
+        "description": "Terreno à venda, 4000 m² - Colinas do Mosteiro de Itaici - Indaiatuba/SP. Terreno com excelente topografia e localização. O Condomínio é maravilhoso, com muito verde, com lagos, e segurança e portaria funcionando 24h/dia. Além disso, o condomínio oferece lagos, Pista de cooper, Salão de festas, Playground, Academia, e muito mais.",
+        "price_brl": 1400000,
+        "area_m2": 4000,
+        "condo_fee_brl": 300,
+        "condo_fee_exempt": null,
+        "iptu_brl": null,
+        "iptu_exempt": null,
+        "address_displayed": "Alameda dos Mognos - Colinas do Mosteiro de Itaici, Indaiatuba - SP",
+        "street": "Alameda dos Mognos",
+        "neighborhood": "Colinas do Mosteiro de Itaici",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": null,
+        "advertiser": "Bonfim Negócios Imobiliários",
+        "creci": "39821-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": "excelente",
+        "infrastructure": [
+          "lago de pesca",
+          "Pista de cooper",
+          "Salão de festas",
+          "Playground",
+          "Academia"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2024-07-30T00:00:00Z",
+        "updated_at": "2024-09-13T00:00:00Z",
+        "photo_count": 9,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2795566013",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-residencial-milano-bairros-indaiatuba-300m2-venda-RS465000-id-2795566013/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 465000,
+        "area_m2": 300,
+        "price_per_m2_brl": 1550.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 420,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 243,
+        "iptu_exempt": false,
+        "neighborhood": "Residencial Milano",
+        "address_displayed": "Rua Betty Hass de Campos, 221 - Residencial Milano, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 300m² - Residencial Milano",
+        "description": null,
+        "price_brl": 465000,
+        "area_m2": 300,
+        "condo_fee_brl": 420,
+        "condo_fee_exempt": null,
+        "iptu_brl": 243,
+        "iptu_exempt": null,
+        "address_displayed": "Rua Betty Hass de Campos, 221 - Residencial Milano, Indaiatuba - SP",
+        "street": "Rua Betty Hass de Campos",
+        "neighborhood": "Residencial Milano",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Residencial Milano",
+        "advertiser": "Espaço Haus Inteligência Imobiliária Ltda. Me",
+        "creci": "27274-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": "Leve aclive",
+        "infrastructure": [
+          "Duas quadras de tênis",
+          "Quadra poliesportiva",
+          "Quadra de streetball",
+          "Horta comunitária",
+          "Espaço fitness fechado",
+          "Academia ao ar livre",
+          "Salão de festas",
+          "Espaço gourmet",
+          "Playground",
+          "Pet space"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2025-04-08T00:00:00Z",
+        "updated_at": "2025-04-24T00:00:00Z",
+        "photo_count": 30,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2816437722",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-mato-dentro-bairros-indaiatuba-200m2-venda-RS325000-id-2816437722/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 325000,
+        "area_m2": 200,
+        "price_per_m2_brl": 1625.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": "MATO DENTRO",
+        "address_displayed": "Estrada Municipal Salvador Canton Garcia, 951 - MATO DENTRO, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 200m² - MATO DENTRO",
+        "description": "Excelente oportunidade de investimento! Este lote de 200m², com ótima topografia, está localizado no Condomínio Reserva Botânica, um empreendimento planejado para oferecer conforto, lazer e segurança, pensado para todas as idades e perfis de moradores. A previsão de entrega e liberação para obras é agosto de 2026, o que torna o lote uma excelente oportunidade de valorização até a conclusão do empreendimento.",
+        "price_brl": 325000,
+        "area_m2": 200,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": true,
+        "iptu_brl": null,
+        "iptu_exempt": true,
+        "address_displayed": "Estrada Municipal Salvador Canton Garcia, 951 - MATO DENTRO, Indaiatuba - SP",
+        "street": "Estrada Municipal Salvador Canton Garcia",
+        "neighborhood": "MATO DENTRO",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Reserva Botânica",
+        "advertiser": "Espaço Haus Inteligência Imobiliária Ltda. Me",
+        "creci": "27274-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [
+          "Jardim",
+          "Salão de festas",
+          "Academia"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2025-06-24",
+        "updated_at": "2025-07-24",
+        "photo_count": 12,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2833665632",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-park-real-bairros-indaiatuba-150m2-venda-RS371000-id-2833665632/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 371000,
+        "area_m2": 150,
+        "price_per_m2_brl": 2473.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 250,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 900,
+        "iptu_exempt": false,
+        "neighborhood": "Jardim Park Real",
+        "address_displayed": "Avenida Antonio José Petrilli - Jardim Park Real, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 150m² - Jardim Park Real",
+        "description": "Lote plano à venda no Condomínio Park Real em Indiatuba! Belíssimo terreno à venda com metragem de 150 m² (7,5 m de frente por 20 m nas laterais). Topografia plana: fácil e rápido para receber seu projeto! Já tem casas construídas nas laterais e fundo. Condomínio estruturado e muito valorizado! Park Real oferece segurança e lazer para toda a família: campo de futebol, quadra poliesportiva, salão de festas, espaço gourmet com churrasqueira e playground.",
+        "price_brl": 371000,
+        "area_m2": 150,
+        "condo_fee_brl": 250,
+        "condo_fee_exempt": false,
+        "iptu_brl": 900,
+        "iptu_exempt": false,
+        "address_displayed": "Avenida Antonio José Petrilli - Jardim Park Real, Indaiatuba - SP",
+        "street": "Avenida Antonio José Petrilli",
+        "neighborhood": "Jardim Park Real",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Park Real",
+        "advertiser": "Seja Indaiatuba Consultoria Em Imóveis",
+        "creci": "178567-F-SP",
+        "lot_dimensions": "7,5 m de frente por 20 m nas laterais",
+        "frontage": 7.5,
+        "topography": "plana",
+        "infrastructure": [
+          "campo de futebol",
+          "quadra poliesportiva",
+          "salão de festas",
+          "espaço gourmet com churrasqueira",
+          "playground"
+        ],
+        "condominium_features": [],
+        "latitude": -23.092917,
+        "longitude": -47.239914,
+        "published_at": "2025-09-04T00:00:00Z",
+        "updated_at": "2025-09-18T00:00:00Z",
+        "photo_count": 10,
+        "has_existing_improvement": true,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2843394231",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-nucleo-residencial-professor-carlos-aldrovandi-bairros-indaiatuba-332m2-venda-RS300000-id-2843394231/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 300000,
+        "area_m2": 332,
+        "price_per_m2_brl": 903.61,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": true,
+        "iptu_displayed": null,
+        "iptu_brl": 88,
+        "iptu_exempt": false,
+        "neighborhood": "NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI",
+        "address_displayed": "Rua Alfio Mazzoni, 24 - NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 332m² - NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI",
+        "description": "Lote/Terreno à venda, 332m² - NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI",
+        "price_brl": 300000,
+        "area_m2": 332,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": true,
+        "iptu_brl": 88,
+        "iptu_exempt": null,
+        "address_displayed": "Rua Alfio Mazzoni, 24 - NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI, Indaiatuba - SP",
+        "street": "Rua Alfio Mazzoni",
+        "neighborhood": "NÚCLEO RESIDENCIAL PROFESSOR CARLOS ALDROVANDI",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": null,
+        "advertiser": "Espaço Haus Inteligência Imobiliária Ltda. Me",
+        "creci": "27274-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2025-10-14T00:00:00Z",
+        "updated_at": "2026-10-14T00:00:00Z",
+        "photo_count": 10,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2869725388",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-reserva-petrus-bairros-indaiatuba-1103m2-venda-RS1654275-id-2869725388/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1654275,
+        "area_m2": 1103,
+        "price_per_m2_brl": 1499.8,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 1700,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": 900,
+        "iptu_exempt": false,
+        "neighborhood": "Reserva Petrus",
+        "address_displayed": "Rua Joaquim de Abreu, s/n - Reserva Petrus, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 1103m² - Reserva Petrus",
+        "description": "Terreno com ótima topografia, localizado em uma das regiões mais valorizadas de Indaiatuba. O Reserva Petrus é um condomínio fechado que oferece segurança, conforto e sofisticação para quem busca viver bem, com tranquilidade e excelente infraestrutura. Está situado próximo ao Parque Ecológico, uma das principais áreas de lazer e contato com a natureza da cidade, além de contar com fácil acesso a diversas regiões.",
+        "price_brl": 1654275,
+        "area_m2": 1103,
+        "condo_fee_brl": 1700,
+        "condo_fee_exempt": null,
+        "iptu_brl": 900,
+        "iptu_exempt": null,
+        "address_displayed": "Rua Joaquim de Abreu, s/n - Reserva Petrus, Indaiatuba - SP",
+        "street": "Rua Joaquim de Abreu",
+        "neighborhood": "Reserva Petrus",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": "Reserva Petrus",
+        "advertiser": "Baruke Imóveis",
+        "creci": "030631-J-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": "Aclive",
+        "infrastructure": [
+          "Piscina",
+          "Academia",
+          "Playground"
+        ],
+        "condominium_features": [],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2026-02-10T00:00:00Z",
+        "updated_at": "2026-02-10T00:00:00Z",
+        "photo_count": 40,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2880153678",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-alvorada-bairros-indaiatuba-340m2-venda-RS480000-id-2880153678/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 480000,
+        "area_m2": 340,
+        "price_per_m2_brl": 1411.76,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": 150,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": "Chácara Alvorada",
+        "address_displayed": "Estrada Municipal José Costa de Mesquita, 415 - Chácara Alvorada, Indaiatuba - SP",
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {
+        "title": "Lote/Terreno à venda, 340m² - Chácara Alvorada",
+        "description": "Oportunidade de compra na Chácara Alvorada, em Indaiatuba! Terreno de esquina com área total de 340m², com todas as infraestruturas necessárias: energia, água, pavimentação e esgoto. Liberado para construção e pronto para financiamento. Além disso, o condomínio conta com fiação subterrânea e oferece uma ampla área de lazer com academia, brinquedoteca, campo de futebol, churrasqueira, piscina, playground, quadra de tênis, quadra poliesportiva e salão de festas. Aproveite essa chance única e garanta já o seu espaço para construir a casa dos seus sonhos. Entre em contato para mais informações.",
+        "price_brl": 480000,
+        "area_m2": 340,
+        "condo_fee_brl": 150,
+        "condo_fee_exempt": false,
+        "iptu_brl": null,
+        "iptu_exempt": null,
+        "address_displayed": "Estrada Municipal José Costa de Mesquita, 415 - Chácara Alvorada, Indaiatuba - SP",
+        "street": "Estrada Municipal José Costa de Mesquita",
+        "neighborhood": "Chácara Alvorada",
+        "city": "Indaiatuba",
+        "state": "SP",
+        "condominium_name": null,
+        "advertiser": "Patricia Cunha - Pleno Imóveis",
+        "creci": "234652-F-SP",
+        "lot_dimensions": null,
+        "frontage": null,
+        "topography": null,
+        "infrastructure": [
+          "energia",
+          "água",
+          "pavimentação",
+          "esgoto"
+        ],
+        "condominium_features": [
+          "academia",
+          "brinquedoteca",
+          "campo de futebol",
+          "churrasqueira",
+          "piscina",
+          "playground",
+          "quadra de tênis",
+          "quadra poliesportiva",
+          "salão de festas"
+        ],
+        "latitude": null,
+        "longitude": null,
+        "published_at": "2026-04-10T00:00:00Z",
+        "updated_at": "2026-04-10T00:00:00Z",
+        "photo_count": 15,
+        "has_existing_improvement": null,
+        "built_area_m2": null
+      },
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": true
+      }
+    },
+    {
+      "listing_id": "2888711734",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-esplanada-bairros-indaiatuba-300m2-venda-RS529950-id-2888711734/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 529950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1766.5,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2888711812",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-das-maritacas-bairros-indaiatuba-150m2-venda-RS184950-id-2888711812/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 184950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1233.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2888712408",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regente-bairros-indaiatuba-346m2-venda-RS428950-id-2888712408/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 428950,
+        "area_m2": 346,
+        "price_per_m2_brl": 1239.74,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892233433",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bela-vista-bairros-indaiatuba-305m2-venda-RS389950-id-2892233433/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 389950,
+        "area_m2": 305,
+        "price_per_m2_brl": 1278.52,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892240327",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regente-bairros-indaiatuba-337m2-venda-RS425950-id-2892240327/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 425950,
+        "area_m2": 337,
+        "price_per_m2_brl": 1263.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892240934",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-maringa-bairros-indaiatuba-310m2-venda-RS449950-id-2892240934/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 310,
+        "price_per_m2_brl": 1451.45,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892241294",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-residencial-vila-fahl-bairros-indaiatuba-150m2-venda-RS279950-id-2892241294/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 279950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1866.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892241312",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-300m2-venda-RS399950-id-2892241312/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 399950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1333.17,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892243006",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-recanto-campestre-internacional-de-viracopos-gleba-5-bairros-indaiatuba-1000m2-venda-RS509950-id-2892243006/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 509950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 509.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892243611",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardins-di-roma-bairros-indaiatuba-300m2-venda-RS449950-id-2892243611/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1499.83,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892243807",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-residencial-vila-fahl-bairros-indaiatuba-150m2-venda-RS279950-id-2892243807/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 279950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1866.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892244003",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-esplanada-bairros-indaiatuba-300m2-venda-RS509950-id-2892244003/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 509950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1699.83,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2892245380",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regente-bairros-indaiatuba-346m2-venda-RS428950-id-2892245380/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 428950,
+        "area_m2": 346,
+        "price_per_m2_brl": 1239.74,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2893230691",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardins-di-roma-bairros-indaiatuba-320m2-venda-RS466950-id-2893230691/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 466950,
+        "area_m2": 320,
+        "price_per_m2_brl": 1459.22,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2893233177",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-333m2-venda-RS414950-id-2893233177/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 414950,
+        "area_m2": 333,
+        "price_per_m2_brl": 1246.1,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2893233373",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardins-di-roma-bairros-indaiatuba-300m2-venda-RS449950-id-2893233373/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1499.83,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2893979887",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-2050m2-venda-RS1600000-id-2893979887/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1600000,
+        "area_m2": 2050,
+        "price_per_m2_brl": 780.49,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2894011489",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-residencial-sabias-bairros-indaiatuba-150m2-venda-RS204950-id-2894011489/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 204950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1366.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2896536256",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-residencial-vila-fahl-bairros-indaiatuba-150m2-venda-RS279950-id-2896536256/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 279950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1866.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2896537328",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-333m2-venda-RS394950-id-2896537328/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 394950,
+        "area_m2": 333,
+        "price_per_m2_brl": 1186.04,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2896537329",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-397m2-venda-RS476950-id-2896537329/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 476950,
+        "area_m2": 397,
+        "price_per_m2_brl": 1201.39,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2896538035",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bela-vista-bairros-indaiatuba-305m2-venda-RS389950-id-2896538035/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 389950,
+        "area_m2": 305,
+        "price_per_m2_brl": 1278.52,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2896538395",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-alvorada-bairros-indaiatuba-387m2-venda-RS489950-id-2896538395/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 489950,
+        "area_m2": 387,
+        "price_per_m2_brl": 1266.02,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900478865",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regente-bairros-indaiatuba-346m2-venda-RS428950-id-2900478865/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 428950,
+        "area_m2": 346,
+        "price_per_m2_brl": 1239.74,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900480052",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-casablanca-bairros-indaiatuba-203m2-venda-RS309950-id-2900480052/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 309950,
+        "area_m2": 203,
+        "price_per_m2_brl": 1526.85,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900480831",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-viena-bairros-indaiatuba-250m2-venda-RS399950-id-2900480831/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 399950,
+        "area_m2": 250,
+        "price_per_m2_brl": 1599.8,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900480892",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-monte-carlo-bairros-indaiatuba-150m2-venda-RS270250-id-2900480892/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 270250,
+        "area_m2": 150,
+        "price_per_m2_brl": 1801.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900481239",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-159m2-venda-RS229950-id-2900481239/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 229950,
+        "area_m2": 159,
+        "price_per_m2_brl": 1446.23,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900481818",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-das-bandeiras-bairros-indaiatuba-com-garagem-250m2-venda-RS699950-id-2900481818/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 250,
+        "price_per_m2_brl": 2799.8,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900482041",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardins-di-roma-bairros-indaiatuba-300m2-venda-RS449950-id-2900482041/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1499.83,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900484659",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-nova-veneza-bairros-indaiatuba-150m2-venda-RS287950-id-2900484659/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 287950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1919.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900485190",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bom-sucesso-bairros-indaiatuba-150m2-venda-RS244950-id-2900485190/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 244950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1633.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900486507",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-maringa-bairros-indaiatuba-310m2-venda-RS449950-id-2900486507/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 310,
+        "price_per_m2_brl": 1451.45,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900486647",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bom-sucesso-bairros-indaiatuba-150m2-venda-RS259950-id-2900486647/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 259950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1733.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900486975",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-333m2-venda-RS394950-id-2900486975/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 394950,
+        "area_m2": 333,
+        "price_per_m2_brl": 1186.04,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900487434",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-esplanada-bairros-indaiatuba-409m2-venda-RS904950-id-2900487434/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 904950,
+        "area_m2": 409,
+        "price_per_m2_brl": 2212.59,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900487532",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-europa-bairros-indaiatuba-250m2-venda-RS449950-id-2900487532/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 250,
+        "price_per_m2_brl": 1799.8,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900489695",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-300m2-venda-RS349950-id-2900489695/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 349950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1166.5,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2900962699",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-caldeira-bairros-indaiatuba-311m2-venda-RS474950-id-2900962699/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 474950,
+        "area_m2": 311,
+        "price_per_m2_brl": 1527.17,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2901339896",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-207m2-venda-RS259950-id-2901339896/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 259950,
+        "area_m2": 207,
+        "price_per_m2_brl": 1255.8,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2902108331",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-nova-veneza-bairros-indaiatuba-150m2-venda-RS251950-id-2902108331/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 251950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1679.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2902108440",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bela-vista-bairros-indaiatuba-305m2-venda-RS389950-id-2902108440/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 389950,
+        "area_m2": 305,
+        "price_per_m2_brl": 1278.52,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2902108939",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-residencial-vila-fahl-bairros-indaiatuba-150m2-venda-RS279950-id-2902108939/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 279950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1866.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2902412109",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-residencial-sabias-bairros-indaiatuba-150m2-venda-RS269950-id-2902412109/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 269950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1799.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2906792404",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-belvedere-bairros-indaiatuba-300m2-venda-RS469950-id-2906792404/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 469950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1566.5,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2906793333",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-paulista-bairros-indaiatuba-150m2-venda-RS249950-id-2906793333/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 249950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1666.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2906793553",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-monte-carlo-bairros-indaiatuba-150m2-venda-RS273714-id-2906793553/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 273714,
+        "area_m2": 150,
+        "price_per_m2_brl": 1824.76,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2906794800",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-paulista-bairros-indaiatuba-150m2-venda-RS249950-id-2906794800/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 249950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1666.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2909305154",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-maringa-bairros-indaiatuba-405m2-venda-RS455000-id-2909305154/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 455000,
+        "area_m2": 405,
+        "price_per_m2_brl": 1123.46,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2909305677",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-helvetia-country-bairros-indaiatuba-1579m2-venda-RS2605000-id-2909305677/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 2605000,
+        "area_m2": 1579,
+        "price_per_m2_brl": 1649.78,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2909306533",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-1274m2-venda-RS636000-id-2909306533/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 636000,
+        "area_m2": 1274,
+        "price_per_m2_brl": 499.22,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2909308438",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-reserva-petrus-bairros-indaiatuba-1064m2-venda-RS1390000-id-2909308438/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1390000,
+        "area_m2": 1064,
+        "price_per_m2_brl": 1306.39,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2909309332",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-reserva-itanhanga-bairros-indaiatuba-530m2-venda-RS1190000-id-2909309332/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1190000,
+        "area_m2": 530,
+        "price_per_m2_brl": 2245.28,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2911669406",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-alvorada-bairros-indaiatuba-980m2-venda-RS1150000-id-2911669406/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1150000,
+        "area_m2": 980,
+        "price_per_m2_brl": 1173.47,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2911671283",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-alvorada-bairros-indaiatuba-1065m2-venda-RS1200000-id-2911671283/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1200000,
+        "area_m2": 1065,
+        "price_per_m2_brl": 1126.76,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2911916078",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-dos-colibris-bairros-indaiatuba-150m2-venda-RS180000-id-2911916078/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 180000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1200.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2911980030",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS165000-id-2911980030/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 165000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1100.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2911980752",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS165000-id-2911980752/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 165000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1100.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2912054044",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-colinas-de-indaiatuba-bairros-indaiatuba-300m2-venda-RS465000-id-2912054044/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 465000,
+        "area_m2": 300,
+        "price_per_m2_brl": 1550.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2912118817",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacaras-traviu-bairros-indaiatuba-200m2-venda-RS338950-id-2912118817/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 338950,
+        "area_m2": 200,
+        "price_per_m2_brl": 1694.75,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2912453325",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-residencial-vila-fahl-bairros-indaiatuba-150m2-venda-RS279950-id-2912453325/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 279950,
+        "area_m2": 150,
+        "price_per_m2_brl": 1866.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2914122684",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-312m2-venda-RS329950-id-2914122684/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 329950,
+        "area_m2": 312,
+        "price_per_m2_brl": 1057.53,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2914930554",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-park-real-bairros-indaiatuba-203m2-venda-RS520000-id-2914930554/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 520000,
+        "area_m2": 203,
+        "price_per_m2_brl": 2561.58,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2915413464",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS930000-id-2915413464/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 930000,
+        "area_m2": 1000,
+        "price_per_m2_brl": 930.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2915426558",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-laguna-bairros-indaiatuba-300m2-venda-RS435000-id-2915426558/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 435000,
+        "area_m2": 300,
+        "price_per_m2_brl": 1450.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2916768694",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regina-bairros-indaiatuba-287m2-venda-RS531950-id-2916768694/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 531950,
+        "area_m2": 287,
+        "price_per_m2_brl": 1853.48,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2916826999",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacara-alvorada-bairros-indaiatuba-1000m2-venda-RS585500-id-2916826999/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 585500,
+        "area_m2": 1000,
+        "price_per_m2_brl": 585.5,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917530862",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917530862/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917540782",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917540782/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917553652",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917553652/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917870199",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917870199/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917888420",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917888420/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2917909827",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-indaiatuba-golf-bairros-indaiatuba-1000m2-venda-RS699950-id-2917909827/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 699950,
+        "area_m2": 1000,
+        "price_per_m2_brl": 699.95,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2919165098",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-comercial-monte-castelo-bairros-indaiatuba-606m2-venda-RS819062-id-2919165098/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 819062,
+        "area_m2": 606,
+        "price_per_m2_brl": 1351.59,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2921313492",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-regente-bairros-indaiatuba-304m2-venda-RS449950-id-2921313492/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 449950,
+        "area_m2": 304,
+        "price_per_m2_brl": 1480.1,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2921322690",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-397m2-venda-RS476950-id-2921322690/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 476950,
+        "area_m2": 397,
+        "price_per_m2_brl": 1201.39,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2922338974",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-park-vista-real-bairros-indaiatuba-320m2-venda-RS415000-id-2922338974/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 415000,
+        "area_m2": 320,
+        "price_per_m2_brl": 1296.88,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2923636483",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-loteamento-terras-de-obwalden-bairros-indaiatuba-300m2-venda-RS435000-id-2923636483/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 435000,
+        "area_m2": 300,
+        "price_per_m2_brl": 1450.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2924518688",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-santorini-bairros-indaiatuba-500m2-venda-RS520000-id-2924518688/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 520000,
+        "area_m2": 500,
+        "price_per_m2_brl": 1040.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2924646610",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-villa-sapezal-bairros-indaiatuba-360m2-venda-RS675000-id-2924646610/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 675000,
+        "area_m2": 360,
+        "price_per_m2_brl": 1875.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2925740199",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-bela-vista-bairros-indaiatuba-544m2-venda-RS520000-id-2925740199/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 520000,
+        "area_m2": 544,
+        "price_per_m2_brl": 955.88,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926002300",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-altos-da-bela-vista-bairros-indaiatuba-300m2-venda-RS349950-id-2926002300/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 349950,
+        "area_m2": 300,
+        "price_per_m2_brl": 1166.5,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926015180",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-vale-do-sol-bairros-indaiatuba-1080m2-venda-RS499430-id-2926015180/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 499430,
+        "area_m2": 1080,
+        "price_per_m2_brl": 462.44,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926643324",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-morumbi-bairros-indaiatuba-1000m2-venda-RS1520000-id-2926643324/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 1520000,
+        "area_m2": 1000,
+        "price_per_m2_brl": 1520.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=2",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926747775",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-veneza-bairros-indaiatuba-150m2-venda-RS250000-id-2926747775/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 250000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1666.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926748010",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-154m2-venda-RS188850-id-2926748010/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 188850,
+        "area_m2": 154,
+        "price_per_m2_brl": 1226.3,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926748511",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS187000-id-2926748511/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 187000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1246.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926748787",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-colinas-de-indaiatuba-bairros-indaiatuba-300m2-venda-RS390000-id-2926748787/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 390000,
+        "area_m2": 300,
+        "price_per_m2_brl": 1300.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926748894",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-nova-veneza-bairros-indaiatuba-150m2-venda-RS265000-id-2926748894/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 265000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1766.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926748898",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-paulista-bairros-indaiatuba-150m2-venda-RS200000-id-2926748898/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 200000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1333.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926749242",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-150m2-venda-RS160000-id-2926749242/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 160000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1066.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926749612",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-residencial-sabias-bairros-indaiatuba-150m2-venda-RS190000-id-2926749612/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 190000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1266.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926749945",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-residencial-sabias-bairros-indaiatuba-150m2-venda-RS199000-id-2926749945/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 199000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1326.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926749964",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS165000-id-2926749964/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 165000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1100.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926750472",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-chacaras-alvorada-bairros-indaiatuba-150m2-venda-RS190000-id-2926750472/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 190000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1266.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926750947",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-150m2-venda-RS160000-id-2926750947/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 160000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1066.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926751067",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-150m2-venda-RS262000-id-2926751067/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 262000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1746.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial&pagina=3",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926753080",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-campo-bonito-bairros-indaiatuba-150m2-venda-RS185000-id-2926753080/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 185000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1233.33,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/?onde=%2CS%C3%A3o+Paulo%2CIndaiatuba%2C%2C%2C%2C%2Ccity%2CBR%3ESao+Paulo%3ENULL%3EIndaiatuba%2C-23.088139%2C-47.208017%2C&tipos=lote-terreno_residencial",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926754141",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS165000-id-2926754141/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 165000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1100.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926810786",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-residencial-indaia-bairros-indaiatuba-1200m2-venda-RS650000-id-2926810786/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 650000,
+        "area_m2": 1200,
+        "price_per_m2_brl": 541.67,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926983537",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-jardim-residencial-nova-veneza-bairros-indaiatuba-150m2-venda-RS249000-id-2926983537/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 249000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1660.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    },
+    {
+      "listing_id": "2926995619",
+      "original_url": "https://www.vivareal.com.br/imovel/lote-terreno-parque-barnabe-bairros-indaiatuba-150m2-venda-RS192000-id-2926995619/",
+      "collected_at": "2026-12-15T07:38:01+00:00",
+      "source_list_page": {
+        "price_displayed": null,
+        "price_brl": 192000,
+        "area_m2": 150,
+        "price_per_m2_brl": 1280.0,
+        "condo_fee_displayed": null,
+        "condo_fee_brl": null,
+        "condo_fee_exempt": false,
+        "iptu_displayed": null,
+        "iptu_brl": null,
+        "iptu_exempt": false,
+        "neighborhood": null,
+        "address_displayed": null,
+        "city": "Indaiatuba",
+        "state": "SP"
+      },
+      "firecrawl_enrichment": {},
+      "collector": {
+        "discovered_on": "https://www.vivareal.com.br/venda/sp/indaiatuba/lote-terreno_residencial/#main-content",
+        "status": "observed",
+        "enriched_this_run": false
+      }
+    }
+  ]
+}
